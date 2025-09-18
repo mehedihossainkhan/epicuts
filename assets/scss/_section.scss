@@ -1,0 +1,594 @@
+@use "common" as *;
+
+.add-row {
+  --bs-gutter-x: 12px;
+  --bs-gutter-y: 12px;
+  position: relative;
+
+  .sticky-section {
+    position: sticky;
+    top: 100px;
+    height: 100%;
+    transition: all 0.5s ease;
+  }
+}
+
+.view-row {
+  --bs-gutter-x: 12px;
+  --bs-gutter-y: 12px;
+}
+
+.common-title-1 {
+  margin: 0;
+  color: rgb(245, 245, 245);
+  font-family: Inter, "Inter Placeholder", sans-serif;
+  font-feature-settings: normal;
+  font-size: 47px;
+  font-style: normal;
+  font-weight: 700;
+
+  span {
+    color: rgb(255, 111, 71);
+    font-family: "gITC Garamond Std Light Narrow Italic", sans-serif;
+    font-feature-settings: normal;
+    font-size: 57px;
+    font-style: italic;
+    font-weight: 200;
+  }
+}
+
+.common-sub-1 {
+  display: inline-block;
+  font-size: 26px;
+  line-height: 1.2;
+  color: rgb(161, 161, 161);
+  font-family: "Inter", "Inter Placeholder", sans-serif;
+  font-weight: 500;
+  @include mq(md){
+    font-size: 18px;
+  }
+  @include mq(xs){
+    font-size: 18px;
+  }
+}
+
+.common-btn1 {
+  background-image: linear-gradient(rgb(54, 54, 54) 0%, rgb(24, 24, 24) 100%);
+  background-color: transparent;
+  padding:20px 42px;
+  color: #fff;
+  font-family: "Clash Display Medium", "Clash Display Medium Placeholder", sans-serif;
+  font-size: 19px;
+  border: none;
+  border-radius: 18px;
+  box-shadow: rgba(0, 0, 0, 0.54) 0px 0px 19px 0px;
+  box-sizing: border-box;
+}
+
+.common-btn2{
+
+  background-color: #fff;
+  padding: 20px 42px;
+  color: #000;
+  font-family: "Clash Display Medium", "Clash Display Medium Placeholder", sans-serif;
+  font-size: 19px;
+  border: none;
+  border-radius: 18px;
+  box-shadow: rgba(0, 0, 0, 0.54) 0px 0px 19px 0px;
+  box-sizing: border-box;
+}
+
+
+
+
+
+
+.viewer-section {
+  margin-top: -3px;
+}
+
+.add-section {
+  margin-top: -3px;
+}
+
+.hero-section {
+  margin-bottom: -3px;
+}
+
+
+.hero-area {
+
+  border-radius: 15px;
+  height: 90vh;
+  width: 100%;
+  position: relative;
+  background-color: #fff;
+  z-index: 1;
+
+  .ht-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-size: 37px;
+    background-repeat: repeat;
+    background-position: center center;
+    opacity: 0.09;
+    z-index: -1;
+  }
+}
+.hero-btn-wrapper{
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  @include mq(xs){
+    flex-direction: column;
+  }
+  .common-btn1{
+    @include mq(xs){
+      width: 100%;
+      text-align: center;
+    }
+
+  }
+  .common-btn2{
+    @include mq(xs){
+      width: 100%;
+      text-align: center;
+    }
+  }
+}
+.hero-title-wrapper {
+  position: relative;
+  z-index: 0;
+
+  h2 {
+    display: inline-block;
+    font-size: 110px;
+    font-family: "Inter", "Inter Placeholder", sans-serif;
+    font-weight: 800;
+    line-height: 1;
+    color: #000;
+    @include mq(lg){
+      font-size: 89px;
+    }
+    @include mq(md){
+      font-size: 78px;
+    }
+    @include mq(xs){
+      font-size: 70px;
+    }
+    video {
+      max-width: 262px;
+      width: 100%;
+      border-radius: 60px;
+      @include mq(md){
+        max-width: 193px;
+      }
+      @include mq(xs){
+        max-width: 193px;
+      }
+    }
+  }
+
+  .ht-shape {
+    display: inline-block;
+    z-index: 1;
+    position: absolute;
+    box-sizing: border-box;
+    color: rgb(0, 0, 0);
+    fill: rgb(0, 0, 0);
+    top: 18%;
+    right: 36%;
+    filter: drop-shadow(rgba(0, 0, 0, 0.49) 0px 0px 11px);
+    @include mq(lg){
+      top: 25%;
+      right: 22%;
+    }
+    @include mq(md){
+      top: 35%;
+      right: 10%;
+    }
+    @include mq(xs){
+    display: none;
+    }
+  }
+}
+
+
+
+
+
+.add-thumb {
+  width: 100%;
+  height: 100%;
+
+  img {
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgba(#ffffff, 0.15);
+    border-radius: 18px;
+  }
+}
+
+.viewer-video {
+  height: 100%;
+  video {
+    object-fit: cover;
+    width: 100%;
+    max-height: 573px;
+    border-radius: 16px;
+    border: 1px solid rgba(#fff, 0.15);
+    height: 100%;
+  }
+}
+
+.viewer-title {
+  h4 {
+    color: rgb(245, 245, 245);
+    font-family: Inter, "Inter Placeholder", sans-serif;
+    font-feature-settings: normal;
+    font-size: 47px;
+    font-style: normal;
+    font-weight: 700;
+  }
+}
+
+.viewer-perks {
+  ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      box-sizing: border-box;
+      color: rgb(161, 161, 161);
+      font-family: Inter, "Inter Placeholder", sans-serif;
+      font-feature-settings: normal;
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 500;
+      @include mq(md){
+        font-size: 18px;
+      }
+      @include mq(xs){
+        font-size: 18px;
+      }
+      i {
+        color: rgb(255, 111, 71);
+        fill: rgb(255, 111, 71);
+        font-size: 18px;
+
+        &.fa-check {
+          color: rgb(117, 255, 71);
+        }
+      }
+    }
+  }
+}
+
+.viewer-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  background-color: rgb(26, 26, 26);
+  height: 100%;
+  border-radius: 16px;
+  border: 1px solid rgba(#fff, 0.15);
+  @include mq(md){
+    align-items: center;
+  }
+}
+
+.recent-work-video {
+  position: relative;
+  width: 100%;
+  height: 573px;
+  display: block;
+
+  .cover-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+    border-radius: 16px;
+    border: 1px solid rgba(#fff, 0.15);
+    display: block;
+  }
+
+  .video {
+    border-radius: 16px;
+    border: 1px solid rgba(#fff, 0.15);
+    width: 100%;
+    height: 100%;
+    display: none; /* Hide video initially */
+    z-index: 0; /* Ensure the video is behind the cover image */
+  }
+}
+
+.generated-section {
+  position: relative;
+  z-index: 1;
+
+  .g-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-size: 37px;
+    background-repeat: repeat;
+    background-position: center center;
+    opacity: 0.09;
+    z-index: -1;
+    top: 0;
+  }
+
+}
+
+.generated-content {
+  p {
+    box-sizing: border-box;
+    color: rgb(23, 23, 23);
+    font-family: Inter, "Inter Placeholder", sans-serif;
+    font-feature-settings: normal;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 500;
+
+    span {
+      font-size: 39px;
+      font-style: normal;
+      font-weight: 700;
+      @include mq(xs){
+        display: block;
+      }
+    }
+
+  }
+}
+
+.process-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  @include mq(md){
+    flex-wrap: nowrap;
+    flex-direction: column;
+    text-align: center;
+
+  }
+  .process {
+    padding: 40px 80px;
+    border: 1px solid #2e2e2e;
+    display: inline-block;
+    background-color: rgb(26, 26, 26);
+    @include mq(md){
+      display: block;
+
+    }
+    h4 {
+      margin: 0;
+      box-sizing: border-box;
+      color: rgb(245, 245, 245);
+      font-family: Inter, "Inter Placeholder", sans-serif;
+      font-feature-settings: normal;
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: normal;
+      line-height: 28.6px;
+    }
+  }
+}
+
+.newsletter-section {
+  z-index: 1;
+}
+
+.newsletter-area {
+  position: relative;
+  z-index: 1;
+  border-radius: 18px;
+  overflow: clip;
+
+  .n-overlay {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    background-size: 37px;
+    background-repeat: repeat;
+    background-position: center center;
+    opacity: 0.09;
+    z-index: -1;
+    top: 0;
+    left: 0;
+  }
+
+  .n-shape-1 {
+    position: absolute;
+    top: 40px;
+    left: 30px;
+    z-index: -1;
+
+    svg {
+      scale: 0.5;
+    }
+  }
+
+  .n-shape-2 {
+    position: absolute;
+    bottom: -25px;
+    left: 15%;
+    z-index: -1;
+    transform: rotate(30deg);
+    width: 200px;
+    @include mq(md){
+      left: -6%;
+    }
+    @include mq(xs){
+      left: -15%;
+    }
+    svg {
+      width: 100%;
+    }
+  }
+
+  .n-shape-3 {
+    position: absolute;
+    bottom: 50px;
+    left: 25%;
+    z-index: -1;
+
+    svg {
+      scale: 0.3;
+    }
+  }
+
+  .n-shape-4 {
+    position: absolute;
+    bottom: 35px;
+    right: 25%;
+    z-index: -1;
+
+    svg {
+      scale: 0.4;
+    }
+  }
+
+  .n-shape-5 {
+    position: absolute;
+    z-index: -1;
+    right: -9%;
+    bottom: -45%;
+    width: 250px;
+    height: 350px;
+    @include mq(md){
+      right: -20%;
+    }
+    @include mq(xs){
+      right: -32%
+    }
+    svg {
+      scale: 2;
+      @include mq(md){
+        scale: 1.5;
+      }
+      @include mq(xs){
+        scale: 1.5;
+      }
+    }
+  }
+
+
+}
+
+.newsletter-title {
+  h3 {
+    box-sizing: border-box;
+    color: rgb(23, 23, 23);
+    display: block;
+    font-family: Inter, "Inter Placeholder", sans-serif;
+    font-feature-settings: normal;
+    font-size: 47px;
+    font-style: normal;
+    font-weight: 700;
+    letter-spacing: normal;
+    line-height: 47px;
+  }
+}
+
+.email-text-area {
+  p {
+    box-sizing: border-box;
+    color: rgb(161, 161, 161);
+    display: block;
+    font-family: Inter, "Inter Placeholder", sans-serif;
+    font-feature-settings: normal;
+    font-size: 15px;
+    font-style: normal;
+    font-weight: 500;
+    letter-spacing: normal;
+    line-height: 16.5px;
+
+    a {
+      color: rgb(255, 111, 71);
+    }
+  }
+}
+
+.faq-accordian-area {
+  .accordion {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .accordion-item {
+      border-radius: 16px;
+      background-color: rgb(26, 26, 26);
+      overflow: hidden;
+      border: 1px solid rgba(#fff, 0.15);
+    }
+
+    .accordion-body {
+      box-sizing: border-box;
+      color: rgb(161, 161, 161);
+      cursor: pointer;
+      display: block;
+      font-family: Inter, "Inter Placeholder", sans-serif;
+      font-feature-settings: normal;
+      font-size: 15px;
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: normal;
+      line-height: 16.5px;
+      background-color: rgb(26, 26, 26);
+      border-radius: 16px;
+    }
+
+    .accordion-button {
+      background-color: rgb(26, 26, 26);
+      box-sizing: border-box;
+      color: rgb(161, 161, 161);
+      cursor: pointer;
+      display: block;
+      font-family: Inter, "Inter Placeholder", sans-serif;
+      font-feature-settings: normal;
+      font-size: 26px;
+      font-style: normal;
+      font-weight: 500;
+      letter-spacing: normal;
+      line-height: 28.6px;
+      padding: 25px;
+      border-radius: 16px;
+      overflow: hidden;
+    }
+  }
+}
+
+
+.brand-logo-slider{
+  display: flex;
+  gap:60px;
+  align-items: center;
+  .brand-logo{
+    opacity: 0.3;
+    transition: all 0.5s ease;
+    flex: none;
+    img{
+      display: block;
+      width: 100%;
+      height:60px;
+      object-fit: contain;
+    }
+  }
+}
+.marquee {
+  animation: marquee 10s linear infinite; /* Adjust speed as needed */
+}
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  50% { transform: translateX(100%); }
+  100%  { transform: translateX(50%); }
+}
